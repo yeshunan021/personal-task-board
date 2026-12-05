@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="个人任务看板。公开只读，无需登录。任务来自 data/tasks.json。" />
+    <meta name="theme-color" content="#f3efe6" />
+    <title>任务看板</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <div class="brand">
+          <div class="seal-mark" aria-hidden="true">案</div>
+          <div class="brand-text">
+            <h1 id="page-title">任务看板</h1>
+            <p class="sub" id="meta" role="status">正在读取任务…</p>
+          </div>
+        </div>
+        <button id="refresh" type="button" aria-controls="app">
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+            <path d="M13.6 8A5.6 5.6 0 1 1 12.2 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M12.2 1.8V4.6H9.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span class="label">刷新</span>
+        </button>
+      </header>
+      <main id="app" aria-labelledby="page-title"></main>
+      <footer class="foot">公开页面，无需登录。任务写在 data/tasks.json，时间按上海时区显示。</footer>
+    </div>
+    <noscript>
+      <p class="noscript">需要启用 JavaScript 才能读取任务。请打开 JavaScript 后重新进入。</p>
+    </noscript>
+  </body>
+</html>
